@@ -41,7 +41,8 @@
 .box-login input {
     padding: 10px;
     border-radius: 40px;
-    border: 1px solid black;
+    border: 1px solid rgb(123, 123, 123);
+    outline: none;
 }
 
 .box-login button {
@@ -57,6 +58,10 @@
 .text {
     display: flex;
     justify-content: space-between;
+}
+
+span {
+    text-transform: capitalize;
 }
 
 a {
